@@ -1,0 +1,19 @@
+Package: com.robloxguest12.nimicg
+Name: Nimicg
+Version: 1.0.0
+Section: Tweaks
+Priority: optional
+Architecture: iphoneos-arm
+Maintainer: RobloxGuest12
+Author: RobloxGuest12
+Icon: https://u.cubeupload.com/Roblox_Guest12/7a9AppIcon3x.png
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 9.0)
+Description: Gesture-based camera controls for Apple's stock Camera app on iOS 9.
+ Replaces the graphical shutter / mode / thumbnail controls of the stock Camera
+ app with UIKit gesture recognizers: single tap takes a photo, double tap
+ switches between the front and rear camera, long press starts video recording
+ and long press release stops it. The camera preview fills the screen and the
+ native camera engine is left untouched.
+ .
+ Built for: iPhone 6s / iPhone 7 class devices (arm64), iOS 9.x
+ Minimum deployment target: iOS 9.0
